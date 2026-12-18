@@ -1,0 +1,8 @@
+{
+  "appId": "com.mhrnki.informatikaguru",
+  "appName": "Informatika Guru SMP",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}
